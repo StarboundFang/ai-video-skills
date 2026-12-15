@@ -1,0 +1,31 @@
+# ai-video-skills
+
+Field notes turned into reusable agent skills for AI video production.
+Each skill distills a method that was studied from a public tutorial,
+tested in a real daily publishing pipeline, and rewritten as instructions
+an AI agent (or a human director) can actually execute. Promotional content
+from the sources was stripped; methods are credited to their creators.
+
+## Skills
+
+| Skill | What it does | Method credit |
+|-------|--------------|---------------|
+| [taoagou-creative-transition](skills/taoagou-creative-transition/SKILL.md) | Creative-transition design: one everyday object = one visual rule; color-card outfit-change SOP (determinism in code, footage from the model) | 陶阿狗君 @taoagou_X |
+| [realistic-prompt-standard](skills/realistic-prompt-standard/SKILL.md) | Photorealistic human image/video prompt standard: keyword block, concrete person, pinned camera, specific action beats, negative block | own standard |
+| [realistic-motion-prompt](skills/realistic-motion-prompt/SKILL.md) | Face belongs to the image, text only directs motion: first-frame lock, blink/gaze chains, anti-face-drift negatives | Kainative @Kainative |
+| [muse-video-replication](skills/muse-video-replication/SKILL.md) | Replicating viral videos shot-for-shot: measure hard numbers, grid coordinates, prompt tiers, multi-person staging | Eric @LiEvancool |
+| [ai-camera-movement](skills/ai-camera-movement/SKILL.md) | Camera movement with a reason: push/pull semantics, one move per segment, three-image face lock | Lonely @Lonely__MH |
+| [alien-dialogue-commerce-video](skills/alien-dialogue-commerce-video/SKILL.md) | Two-character dialogue commerce shorts: product-backwards topics, hook discipline, one sentence per shot | 老杨啊 @yhslgg |
+| [digital-human-zero-cost](skills/digital-human-zero-cost/SKILL.md) | Digital-human talking head on a Google membership: Flow first-frame video + open-source voice clone + LatentSync lip re-render on Colab | Leaf Yeah! @leaf_sanren |
+
+## How to use
+
+Each `SKILL.md` is self-contained. Drop the folder into your agent's skills
+directory, or read it as a director's checklist before a shoot/generation
+session. Numbers quoted from source tutorials (prices, credits, quotas) are
+the authors' reports at writing time — verify before spending.
+
+## License
+
+MIT. Method credits above belong to the original creators; this repo is an
+independent distillation, not affiliated with them.
