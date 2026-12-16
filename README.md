@@ -31,6 +31,7 @@ from the sources was stripped; methods are credited to their creators.
 | [anti-plastic-realism](skills/anti-plastic-realism/SKILL.md) | Kill the plastic AI look: drop 8K/studio-lighting blacklist words for phone-snapshot imperfection terms, uneven ambient light, skin blood-color, character-anchor face lock, 10-second degrade finish | xiaolu (@TanyaLopezmila) |
 | [viral-remake-engine](skills/viral-remake-engine/SKILL.md) | Automated viral-remake engine: 10-second human curation into an inspiration library, nightly batch teardown and rewrite, editable deliverables, hard QC write-back | 唐东 (@doudouniuto) |
 | [ai-novel-monetization](skills/ai-novel-monetization/SKILL.md) | AI web-novel monetization: platform picks, AI-friendly genres, viral-opening teardown, trope fusion, golden first three chapters, de-AI-flavor prompts, data judgment, scaling | 油条 (@youtiao99) |
+| [low-price-content-funnel](skills/low-price-content-funnel/SKILL.md) | Low-price content funnel: cheap entry product first, recurring-trigger topics that resell monthly, free/paid curiosity-gap split, SNS-to-purchase path, five-metric review | 銅八 (@amakiti777) |
 
 ## How to use
 
