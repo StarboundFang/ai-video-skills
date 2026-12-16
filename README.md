@@ -17,6 +17,7 @@ from the sources was stripped; methods are credited to their creators.
 | [ai-camera-movement](skills/ai-camera-movement/SKILL.md) | Camera movement with a reason: push/pull semantics, one move per segment, three-image face lock | Lonely @Lonely__MH |
 | [alien-dialogue-commerce-video](skills/alien-dialogue-commerce-video/SKILL.md) | Two-character dialogue commerce shorts: product-backwards topics, hook discipline, one sentence per shot | 老杨啊 @yhslgg |
 | [digital-human-zero-cost](skills/digital-human-zero-cost/SKILL.md) | Digital-human talking head on a Google membership: Flow first-frame video + open-source voice clone + LatentSync lip re-render on Colab | Leaf Yeah! @leaf_sanren |
+| [photo-reverse-prompt](skills/photo-reverse-prompt/SKILL.md) | Reverse-engineer a reference photo into a 350–450-word English image prompt that recreates the same person, styling, camera feel and room: identity details first, no beautifying, no guessing what is not visible | own distillation |
 
 ## How to use
 
