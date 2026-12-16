@@ -23,6 +23,7 @@ from the sources was stripped; methods are credited to their creators.
 | [deal-hunting-radar](skills/deal-hunting-radar/SKILL.md) | Automated deal-hunting: 10 sources/tools for free APIs, memberships, VPS, price drops and giveaways, with a dedupe/filter/daily-digest patrol workflow | 小洛 (@lwssfxhj) |
 | [persona-master-template](skills/persona-master-template/SKILL.md) | One face, 100 videos, no face drift: verbatim identity block + five variable slots (scene/outfit/action/expression/light), screen stills before video, one-variable-at-a-time testing | 优俊 (@iamrichfree) |
 | [kids-science-account](skills/kids-science-account/SKILL.md) | AI kids' science account teardown: parent-anxiety-driven engagement, script→storyboard→image→segmented video pipeline, four failure fixes, four monetization routes | 卡尔 (@toolkaer) |
+| [benchmark-radar](skills/benchmark-radar/SKILL.md) | Competitor-account viral radar: velocity & breakout leaderboards, offline transcript extraction with commerce-line tagging, full-text search, MCP queries for hooks | 夏木 (@Tanghulu188) |
 
 ## How to use
 
