@@ -34,6 +34,7 @@ from the sources was stripped; methods are credited to their creators.
 | [low-price-content-funnel](skills/low-price-content-funnel/SKILL.md) | Low-price content funnel: cheap entry product first, recurring-trigger topics that resell monthly, free/paid curiosity-gap split, SNS-to-purchase path, five-metric review | 銅八 (@amakiti777) |
 | [gym-mannequin-videos](skills/gym-mannequin-videos/SKILL.md) | Viral 3D gym mannequin videos in 4 steps: branded mannequin anchor, exercise/equipment/muscle triple, one master prompt for image+video prompts, muscle-highlight animation | karcharodon (@kar4arodon) |
 | [story-studio-pipeline](skills/story-studio-pipeline/SKILL.md) | History/character story short-video pipeline: writing DNA from 370+ viral transcripts, five hook types, audio-first storyboarding, reference-anchored styles, automated CapCut drafts, four monetization routes | 夏木 (@Tanghulu188) |
+| [fairytale-english-benchmark](skills/fairytale-english-benchmark/SKILL.md) | Fairytale-character kids English benchmark: three spoken lines per video, bilingual subtitles with phonetics, precise parent followers, picture-book commerce | 硅基废话 (@DDJCXX) |
 
 ## How to use
 
