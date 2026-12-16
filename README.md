@@ -28,6 +28,7 @@ from the sources was stripped; methods are credited to their creators.
 | [ai-video-forms-guide](skills/ai-video-forms-guide/SKILL.md) | 14 AI video forms selection guide: answer 3 questions (assets, deliverable, setup tolerance) to pick one form, with boundaries and tool stacks per form | Levi 卧云 (@Leviwoyun) |
 | [ai-decision-coach](skills/ai-decision-coach/SKILL.md) | AI as cognitive-inheritance coach: multi-angle decision analysis, pre-mortem failure rehearsal, five abilities to invest in, 30-day experiment | Gelen (@gelen5_young) |
 | [minimax-h3-local](skills/minimax-h3-local/SKILL.md) | Run MiniMax H3 locally free: 8 debunked myths, GPU-tier engine picks, anti-wax-face/lip-sync/stiff-acting fixes, 3D camera-control limits | 方知微 (@superfang119) |
+| [anti-plastic-realism](skills/anti-plastic-realism/SKILL.md) | Kill the plastic AI look: drop 8K/studio-lighting blacklist words for phone-snapshot imperfection terms, uneven ambient light, skin blood-color, character-anchor face lock, 10-second degrade finish | xiaolu (@TanyaLopezmila) |
 
 ## How to use
 
