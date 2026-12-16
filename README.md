@@ -41,6 +41,7 @@ from the sources was stripped; methods are credited to their creators.
 | [ai-beauty-tiktok](skills/ai-beauty-tiktok/SKILL.md) | AI beauty TikTok monetization: persona before face, anchor full-body image, outfit/location stock, Kling dance image-to-video, CapCut assembly, fan-club subscription | えんま (@enma_fire) |
 | [surname-matrix](skills/surname-matrix/SKILL.md) | Surname genealogy account matrix: one surname per account across 30 audiences, tiered rollout, traffic/custom/service monetization, historical-source red lines | 东东 (@dongzaidd) |
 | [ai-site-building-sop](skills/ai-site-building-sop/SKILL.md) | AI site-building SOP: never edit the engine repo, MCP-connect the AI, keyword-need-site scoping, iterate to zero-error health checks, SEO+GEO dual pass | 梁朝伟Jason (@waterxig) |
+| [outfit-change-benchmark](skills/outfit-change-benchmark/SKILL.md) | AI outfit-change teardown: 6-10s golden length, cold-face modeling look with heroine captions, emotion step-change, motion-inertia beat-cut transitions, monetization ladder | 黛米Demi (@DemiInsight) |
 
 ## How to use
 
