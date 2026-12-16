@@ -35,6 +35,7 @@ from the sources was stripped; methods are credited to their creators.
 | [gym-mannequin-videos](skills/gym-mannequin-videos/SKILL.md) | Viral 3D gym mannequin videos in 4 steps: branded mannequin anchor, exercise/equipment/muscle triple, one master prompt for image+video prompts, muscle-highlight animation | karcharodon (@kar4arodon) |
 | [story-studio-pipeline](skills/story-studio-pipeline/SKILL.md) | History/character story short-video pipeline: writing DNA from 370+ viral transcripts, five hook types, audio-first storyboarding, reference-anchored styles, automated CapCut drafts, four monetization routes | 夏木 (@Tanghulu188) |
 | [fairytale-english-benchmark](skills/fairytale-english-benchmark/SKILL.md) | Fairytale-character kids English benchmark: three spoken lines per video, bilingual subtitles with phonetics, precise parent followers, picture-book commerce | 硅基废话 (@DDJCXX) |
+| [kling45-anime-action](skills/kling45-anime-action/SKILL.md) | Kling 4.5 anime action: one first frame + long script for 35-45s, world-state memory, native impact frames, style lock, 480p draft cost flow, lip-sync weakness | Leo (@double_burger_2) |
 
 ## How to use
 
