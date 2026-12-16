@@ -40,6 +40,7 @@ from the sources was stripped; methods are credited to their creators.
 | [realistic-six-slot](skills/realistic-six-slot/SKILL.md) | Realistic portrait six-slot skeleton: lock device/angle first, visible-state expression, stray hairs and fabric, relaxed weight, deliberately broken light, 2-3 physical flaws | 차유나 (@noahvisualsx) |
 | [ai-beauty-tiktok](skills/ai-beauty-tiktok/SKILL.md) | AI beauty TikTok monetization: persona before face, anchor full-body image, outfit/location stock, Kling dance image-to-video, CapCut assembly, fan-club subscription | えんま (@enma_fire) |
 | [surname-matrix](skills/surname-matrix/SKILL.md) | Surname genealogy account matrix: one surname per account across 30 audiences, tiered rollout, traffic/custom/service monetization, historical-source red lines | 东东 (@dongzaidd) |
+| [ai-site-building-sop](skills/ai-site-building-sop/SKILL.md) | AI site-building SOP: never edit the engine repo, MCP-connect the AI, keyword-need-site scoping, iterate to zero-error health checks, SEO+GEO dual pass | 梁朝伟Jason (@waterxig) |
 
 ## How to use
 
