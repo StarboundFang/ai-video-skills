@@ -30,6 +30,7 @@ from the sources was stripped; methods are credited to their creators.
 | [minimax-h3-local](skills/minimax-h3-local/SKILL.md) | Run MiniMax H3 locally free: 8 debunked myths, GPU-tier engine picks, anti-wax-face/lip-sync/stiff-acting fixes, 3D camera-control limits | 方知微 (@superfang119) |
 | [anti-plastic-realism](skills/anti-plastic-realism/SKILL.md) | Kill the plastic AI look: drop 8K/studio-lighting blacklist words for phone-snapshot imperfection terms, uneven ambient light, skin blood-color, character-anchor face lock, 10-second degrade finish | xiaolu (@TanyaLopezmila) |
 | [viral-remake-engine](skills/viral-remake-engine/SKILL.md) | Automated viral-remake engine: 10-second human curation into an inspiration library, nightly batch teardown and rewrite, editable deliverables, hard QC write-back | 唐东 (@doudouniuto) |
+| [ai-novel-monetization](skills/ai-novel-monetization/SKILL.md) | AI web-novel monetization: platform picks, AI-friendly genres, viral-opening teardown, trope fusion, golden first three chapters, de-AI-flavor prompts, data judgment, scaling | 油条 (@youtiao99) |
 
 ## How to use
 
