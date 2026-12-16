@@ -36,6 +36,7 @@ from the sources was stripped; methods are credited to their creators.
 | [story-studio-pipeline](skills/story-studio-pipeline/SKILL.md) | History/character story short-video pipeline: writing DNA from 370+ viral transcripts, five hook types, audio-first storyboarding, reference-anchored styles, automated CapCut drafts, four monetization routes | 夏木 (@Tanghulu188) |
 | [fairytale-english-benchmark](skills/fairytale-english-benchmark/SKILL.md) | Fairytale-character kids English benchmark: three spoken lines per video, bilingual subtitles with phonetics, precise parent followers, picture-book commerce | 硅基废话 (@DDJCXX) |
 | [kling45-anime-action](skills/kling45-anime-action/SKILL.md) | Kling 4.5 anime action: one first frame + long script for 35-45s, world-state memory, native impact frames, style lock, 480p draft cost flow, lip-sync weakness | Leo (@double_burger_2) |
+| [astra-prompting](skills/astra-prompting/SKILL.md) | GPT-6.3 Astra prompting: delete legacy rules, outcome+verification prompts, when to use Persistent mode, mid-run steering, audio/video self-QA | Codez (@0xCodez) |
 
 ## How to use
 
