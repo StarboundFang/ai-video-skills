@@ -25,6 +25,7 @@ from the sources was stripped; methods are credited to their creators.
 | [kids-science-account](skills/kids-science-account/SKILL.md) | AI kids' science account teardown: parent-anxiety-driven engagement, script→storyboard→image→segmented video pipeline, four failure fixes, four monetization routes | 卡尔 (@toolkaer) |
 | [benchmark-radar](skills/benchmark-radar/SKILL.md) | Competitor-account viral radar: velocity & breakout leaderboards, offline transcript extraction with commerce-line tagging, full-text search, MCP queries for hooks | 夏木 (@Tanghulu188) |
 | [digital-human-delivery](skills/digital-human-delivery/SKILL.md) | AI digital-human commercial delivery: pick industries already paying for video, real-footage vs AI boundaries, hook-first voiceover scripts, low-res trial then upscale, 4-step closed loop | Modengsir (@ModengSir) |
+| [ai-video-forms-guide](skills/ai-video-forms-guide/SKILL.md) | 14 AI video forms selection guide: answer 3 questions (assets, deliverable, setup tolerance) to pick one form, with boundaries and tool stacks per form | Levi 卧云 (@Leviwoyun) |
 
 ## How to use
 
