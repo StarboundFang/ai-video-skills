@@ -21,6 +21,7 @@ from the sources was stripped; methods are credited to their creators.
 | [ai-picks-and-shovels](skills/ai-picks-and-shovels/SKILL.md) | Sell picks and shovels in the AI gold rush: seven zero-follower routes (AI receptionists, automations, micro-tools, content agency, workflow packs, team training, AI ops roles), three selection rules and a 30-day launch plan | Parker (@DotComParker) |
 | [netdisk-referral-playbook](skills/netdisk-referral-playbook/SKILL.md) | Cloud-drive referral playbook: viral image posts funnel into fan groups, dual-drive promo codes pinned for signup/save/membership commissions | 蛋仔 (@shayu788) |
 | [deal-hunting-radar](skills/deal-hunting-radar/SKILL.md) | Automated deal-hunting: 10 sources/tools for free APIs, memberships, VPS, price drops and giveaways, with a dedupe/filter/daily-digest patrol workflow | 小洛 (@lwssfxhj) |
+| [persona-master-template](skills/persona-master-template/SKILL.md) | One face, 100 videos, no face drift: verbatim identity block + five variable slots (scene/outfit/action/expression/light), screen stills before video, one-variable-at-a-time testing | 优俊 (@iamrichfree) |
 
 ## How to use
 
