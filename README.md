@@ -27,6 +27,7 @@ from the sources was stripped; methods are credited to their creators.
 | [digital-human-delivery](skills/digital-human-delivery/SKILL.md) | AI digital-human commercial delivery: pick industries already paying for video, real-footage vs AI boundaries, hook-first voiceover scripts, low-res trial then upscale, 4-step closed loop | Modengsir (@ModengSir) |
 | [ai-video-forms-guide](skills/ai-video-forms-guide/SKILL.md) | 14 AI video forms selection guide: answer 3 questions (assets, deliverable, setup tolerance) to pick one form, with boundaries and tool stacks per form | Levi 卧云 (@Leviwoyun) |
 | [ai-decision-coach](skills/ai-decision-coach/SKILL.md) | AI as cognitive-inheritance coach: multi-angle decision analysis, pre-mortem failure rehearsal, five abilities to invest in, 30-day experiment | Gelen (@gelen5_young) |
+| [minimax-h3-local](skills/minimax-h3-local/SKILL.md) | Run MiniMax H3 locally free: 8 debunked myths, GPU-tier engine picks, anti-wax-face/lip-sync/stiff-acting fixes, 3D camera-control limits | 方知微 (@superfang119) |
 
 ## How to use
 
