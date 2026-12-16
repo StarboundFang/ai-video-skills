@@ -20,6 +20,7 @@ from the sources was stripped; methods are credited to their creators.
 | [photo-reverse-prompt](skills/photo-reverse-prompt/SKILL.md) | Reverse-engineer a reference photo into a 350–450-word English image prompt that recreates the same person, styling, camera feel and room: identity details first, no beautifying, no guessing what is not visible | own distillation |
 | [ai-picks-and-shovels](skills/ai-picks-and-shovels/SKILL.md) | Sell picks and shovels in the AI gold rush: seven zero-follower routes (AI receptionists, automations, micro-tools, content agency, workflow packs, team training, AI ops roles), three selection rules and a 30-day launch plan | Parker (@DotComParker) |
 | [netdisk-referral-playbook](skills/netdisk-referral-playbook/SKILL.md) | Cloud-drive referral playbook: viral image posts funnel into fan groups, dual-drive promo codes pinned for signup/save/membership commissions | 蛋仔 (@shayu788) |
+| [deal-hunting-radar](skills/deal-hunting-radar/SKILL.md) | Automated deal-hunting: 10 sources/tools for free APIs, memberships, VPS, price drops and giveaways, with a dedupe/filter/daily-digest patrol workflow | 小洛 (@lwssfxhj) |
 
 ## How to use
 
