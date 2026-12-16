@@ -38,6 +38,7 @@ from the sources was stripped; methods are credited to their creators.
 | [kling45-anime-action](skills/kling45-anime-action/SKILL.md) | Kling 4.5 anime action: one first frame + long script for 35-45s, world-state memory, native impact frames, style lock, 480p draft cost flow, lip-sync weakness | Leo (@double_burger_2) |
 | [astra-prompting](skills/astra-prompting/SKILL.md) | GPT-6.3 Astra prompting: delete legacy rules, outcome+verification prompts, when to use Persistent mode, mid-run steering, audio/video self-QA | Codez (@0xCodez) |
 | [realistic-six-slot](skills/realistic-six-slot/SKILL.md) | Realistic portrait six-slot skeleton: lock device/angle first, visible-state expression, stray hairs and fabric, relaxed weight, deliberately broken light, 2-3 physical flaws | 차유나 (@noahvisualsx) |
+| [ai-beauty-tiktok](skills/ai-beauty-tiktok/SKILL.md) | AI beauty TikTok monetization: persona before face, anchor full-body image, outfit/location stock, Kling dance image-to-video, CapCut assembly, fan-club subscription | えんま (@enma_fire) |
 
 ## How to use
 
