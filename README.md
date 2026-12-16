@@ -44,6 +44,7 @@ from the sources was stripped; methods are credited to their creators.
 | [outfit-change-benchmark](skills/outfit-change-benchmark/SKILL.md) | AI outfit-change teardown: 6-10s golden length, cold-face modeling look with heroine captions, emotion step-change, motion-inertia beat-cut transitions, monetization ladder | 黛米Demi (@DemiInsight) |
 | [auto-account-ops](skills/auto-account-ops/SKILL.md) | Fully automated account operations: four-layer architecture, dual dedupe ledgers, double-confirm idempotent publishing, session/egress guarding, stop conditions, gradual rollout | Ryan (@7998l201) |
 | [viral-hook-replication](skills/viral-hook-replication/SKILL.md) | Viral replication hook method: show the result before the method, answer-first covers, two-line reference teardown, three-post account launch ladder | 雪踏乌云 (@Pluvio9yte) |
+| [livestream-clipping](skills/livestream-clipping/SKILL.md) | Livestream clipping commerce: free authorization, traffic incentives vs clip commissions, AI editing time-saver, benchmark clip-account teardown | 灰度笔记 (@GrayNoteLab) |
 
 ## How to use
 
