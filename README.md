@@ -32,6 +32,7 @@ from the sources was stripped; methods are credited to their creators.
 | [viral-remake-engine](skills/viral-remake-engine/SKILL.md) | Automated viral-remake engine: 10-second human curation into an inspiration library, nightly batch teardown and rewrite, editable deliverables, hard QC write-back | 唐东 (@doudouniuto) |
 | [ai-novel-monetization](skills/ai-novel-monetization/SKILL.md) | AI web-novel monetization: platform picks, AI-friendly genres, viral-opening teardown, trope fusion, golden first three chapters, de-AI-flavor prompts, data judgment, scaling | 油条 (@youtiao99) |
 | [low-price-content-funnel](skills/low-price-content-funnel/SKILL.md) | Low-price content funnel: cheap entry product first, recurring-trigger topics that resell monthly, free/paid curiosity-gap split, SNS-to-purchase path, five-metric review | 銅八 (@amakiti777) |
+| [gym-mannequin-videos](skills/gym-mannequin-videos/SKILL.md) | Viral 3D gym mannequin videos in 4 steps: branded mannequin anchor, exercise/equipment/muscle triple, one master prompt for image+video prompts, muscle-highlight animation | karcharodon (@kar4arodon) |
 
 ## How to use
 
