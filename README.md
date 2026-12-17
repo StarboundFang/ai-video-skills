@@ -46,6 +46,9 @@ from the sources was stripped; methods are credited to their creators.
 | [viral-hook-replication](skills/viral-hook-replication/SKILL.md) | Viral replication hook method: show the result before the method, answer-first covers, two-line reference teardown, three-post account launch ladder | 雪踏乌云 (@Pluvio9yte) |
 | [livestream-clipping](skills/livestream-clipping/SKILL.md) | Livestream clipping commerce: free authorization, traffic incentives vs clip commissions, AI editing time-saver, benchmark clip-account teardown | 灰度笔记 (@GrayNoteLab) |
 
+| [blender-white-model-previs](skills/blender-white-model-previs/SKILL.md) | Blender white-model previs: lock camera/space/blocking/light free before paying for generation, Workbench fast render, zero-cost composition fixes | Miller (@TuyetloanP81840) |
+| [white-model-to-live-action](skills/white-model-to-live-action/SKILL.md) | White-model to photoreal film: triptych character lock, 2K first/last-frame gate, A/B tiered generation halving billed seconds, 480P review then upscale | Miller (@TuyetloanP81840) |
+
 ## How to use
 
 Each `SKILL.md` is self-contained. Drop the folder into your agent's skills
