@@ -49,6 +49,10 @@ from the sources was stripped; methods are credited to their creators.
 | [blender-white-model-previs](skills/blender-white-model-previs/SKILL.md) | Blender white-model previs: lock camera/space/blocking/light free before paying for generation, Workbench fast render, zero-cost composition fixes | Miller (@TuyetloanP81840) |
 | [white-model-to-live-action](skills/white-model-to-live-action/SKILL.md) | White-model to photoreal film: triptych character lock, 2K first/last-frame gate, A/B tiered generation halving billed seconds, 480P review then upscale | Miller (@TuyetloanP81840) |
 
+| [youtube-hook-retention](skills/youtube-hook-retention/SKILL.md) | Hook-first scripting: 21 hook formulas scored before writing, title+cover linted as one pairing, retention drops mapped to beats | Jakeschincariol (youtube-agent-skill) |
+| [longform-writer-khazix](skills/longform-writer-khazix/SKILL.md) | Chinese long-form writing: material-first, one curiosity thread, spoken voice, judgment shown early | 数字生命卡兹克 (KKKKhazix/khazix-skills) |
+| [x-trend-hunting](skills/x-trend-hunting/SKILL.md) | Login-free X research: read posts/trends via free public channels with fallback chains, keyword velocity over volume | Jonnyhlkw (muse-xkit) |
+
 ## How to use
 
 Each `SKILL.md` is self-contained. Drop the folder into your agent's skills
