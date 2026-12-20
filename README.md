@@ -53,7 +53,19 @@ from the sources was stripped; methods are credited to their creators.
 | [longform-writer-khazix](skills/longform-writer-khazix/SKILL.md) | Chinese long-form writing: material-first, one curiosity thread, spoken voice, judgment shown early | 数字生命卡兹克 (KKKKhazix/khazix-skills) |
 | [x-trend-hunting](skills/x-trend-hunting/SKILL.md) | Login-free X research: read posts/trends via free public channels with fallback chains, keyword velocity over volume | Jonnyhlkw (muse-xkit) |
 
+| [ai-sponsor-blogger](skills/ai-sponsor-blogger/SKILL.md) | AI sponsor-blogger monetization: faceless digital-human account, traffic posts + tutorial/review posts mix,蒲公英 pricing with platform/rebate margins built in | 疯狂的烤妹儿 (@CrazyKaomei) |
 | [faceless-code-animation](skills/faceless-code-animation/SKILL.md) | Faceless code-animation playbook: stickman/explainer pure-code video, style-library growth (one style ≈ one star increment), black-horse channel scouting, low-cost account-launch formats | 疯狂的烤妹儿 (@CrazyKaomei) |
+
+## Tools
+
+`tools/validate_skills.py` checks the library before you publish changes:
+every skill has a non-trivial `SKILL.md`, is indexed in the table above,
+and contains no local paths or unfinished placeholders.
+
+```bash
+python3 tools/validate_skills.py          # validate this repo
+python3 -m unittest discover -s tests     # run the validator's tests
+```
 
 ## How to use
 
