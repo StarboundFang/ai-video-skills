@@ -11,7 +11,7 @@ from the sources was stripped; methods are credited to their creators.
 | Skill | What it does | Method credit |
 |-------|--------------|---------------|
 | [taoagou-creative-transition](skills/taoagou-creative-transition/SKILL.md) | Creative-transition design: one everyday object = one visual rule; color-card outfit-change SOP (determinism in code, footage from the model) | 陶阿狗君 @taoagou_X |
-| [realistic-prompt-standard](skills/realistic-prompt-standard/SKILL.md) | Photorealistic human image/video prompt standard: keyword block, concrete person, pinned camera, specific action beats, negative block | own standard |
+| [realistic-prompt-standard](skills/realistic-prompt-standard/SKILL.md) | Photorealistic human image/video prompt standard, 2026-12-22 revision: keyword block without 8K/RAW, deliberate imperfections, per-medium negative rules (positive-only for Video 2), Video 2 production discipline | own standard; revision sources credited in the skill |
 | [realistic-motion-prompt](skills/realistic-motion-prompt/SKILL.md) | Face belongs to the image, text only directs motion: first-frame lock, blink/gaze chains, anti-face-drift negatives | Kainative @Kainative |
 | [muse-video-replication](skills/muse-video-replication/SKILL.md) | Replicating viral videos shot-for-shot: measure hard numbers, grid coordinates, prompt tiers, multi-person staging | Eric @LiEvancool |
 | [ai-camera-movement](skills/ai-camera-movement/SKILL.md) | Camera movement with a reason: push/pull semantics, one move per segment, three-image face lock | Lonely @Lonely__MH |

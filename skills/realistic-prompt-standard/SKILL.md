@@ -1,11 +1,14 @@
-# 写实真人生成提示词标准
+# 写实真人生成提示词标准（2026-12-22 修订版）
 
+写实真人图片/视频生成的提示词标准。2026-12-22 修订：去 8K/RAW photo；负面词分介质（Video 2 改正向描述，生图保留 avoid 块）；新增主动造瑕疵与 Video 2 出片纪律。修订依据：硅基废话《Muse Video 2「去 AI 味」写实 Prompt 全攻略》、edisonZ《Muse Video 2 稳定出片完整实战指南》。
 
 ## 1. 写实风格关键词（必加）
 
 每条写实提示词都要带上：
 
-`photorealistic, shot on Sony A7S III, 35mm lens, shallow depth of field, natural skin texture, film grain, 8K, RAW photo`
+`photorealistic, shot on Sony A7S III, 35mm lens, shallow depth of field, natural skin texture, film grain`
+
+主动造瑕疵（按场景选 2–3 个写进描述，别堆满）：毛孔与轻微油光、过曝泛白、对焦慢半拍、穿旧的衣服、环境底噪感。不用电影光效、无瑕皮肤这类塑料词。
 
 ## 2. 描述真人细节，而不是泛称
 
@@ -29,10 +32,22 @@
 - ❌ 他在动
 - ✅ 他缓慢地转过头，眼睛看向镜头，嘴角带笑，右手轻轻抬起又放下，全程动作流畅自然
 
-## 5. 负面词（避开 AI 味，每次必带）
+## 5. 负面词（分介质）
 
-`avoid: plastic skin, overly smooth face, extra fingers, distorted hands, cartoonish, unnatural movement, glossy texture`
+- **生图**：保留原块，每次必带：`avoid: plastic skin, overly smooth face, extra fingers, distorted hands, cartoonish, unnatural movement, glossy texture`
+- **Video 2**：不写否定块（否定词会反召唤，后期备注会被画进画面），全部改正向描述——要什么写什么（如皮肤带毛孔油光、手部自然完整、动作幅度小而连贯）。后期备注（字幕位置、剪辑要求）不写进提示词。
+
+## 6. Video 2 出片纪律
+
+- 10 秒是画质甜点；宁拆两个 5 秒，不一次生 20 秒。超 20 秒一镜到底必须写死 `one continuous shot, no cuts`（不写模型会偷偷塞跳切）。
+- 先锁首帧再烧视频额度：长相、构图、光线在生图阶段改到满意，确认后再图生视频；写清 2–3 个全程不变的小细节锚点（肩带、耳饰、锁骨链等）。
+- 续写每段重传角色参考图（不重传脸和声音照样漂；续写还会削音频高频）。
+- 改片直接说改什么（"make the jacket red"），不堆「100% 保留原片」。
+- 画面出字逐字加引号。
+- 先定配音秒数，再切分镜。
 
 ## 执行说明
 
-- 生成后仍按既有 QC 流程逐帧检查，提示词达标不等于成片达标。
+- 适用于全部写实真人生成：真人口播、写实照片/视频等。
+- 与项目自己的角色/构图锁定规则叠加执行，不互相替代。
+- 生成后仍按 QC 流程逐帧检查，提示词达标不等于成片达标。
