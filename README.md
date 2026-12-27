@@ -56,6 +56,7 @@ from the sources was stripped; methods are credited to their creators.
 | [ai-sponsor-blogger](skills/ai-sponsor-blogger/SKILL.md) | AI sponsor-blogger monetization: faceless digital-human account, traffic posts + tutorial/review posts mix,蒲公英 pricing with platform/rebate margins built in | 疯狂的烤妹儿 (@CrazyKaomei) |
 | [faceless-code-animation](skills/faceless-code-animation/SKILL.md) | Faceless code-animation playbook: stickman/explainer pure-code video, style-library growth (one style ≈ one star increment), black-horse channel scouting, low-cost account-launch formats | 疯狂的烤妹儿 (@CrazyKaomei) |
 | [muse-video-2-playbook](skills/muse-video-2-playbook/SKILL.md) | Muse Video 2 playbook: five modes (text/image/reference/edit/extend) with reported per-second costs, and the single-shot prompt formula in fixed order | musevideo2.app hands-on guide; tryvideotoprompt & imagesart guides |
+| [realistic-talking-head](skills/realistic-talking-head/SKILL.md) | Realistic talking-head production: the on-camera speaker must actually speak (native generated voice, lip-synced), one locked portrait frame for the whole video, one line per shot ≤10s, broadcast-grade Mandarin clause in every prompt, five-item per-shot prompt checklist, mouth-open frame QC | own distillation |
 
 ## Tools
 
