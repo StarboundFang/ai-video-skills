@@ -58,6 +58,7 @@ from the sources was stripped; methods are credited to their creators.
 | [muse-video-2-playbook](skills/muse-video-2-playbook/SKILL.md) | Muse Video 2 playbook: five modes (text/image/reference/edit/extend) with reported per-second costs, and the single-shot prompt formula in fixed order | musevideo2.app hands-on guide; tryvideotoprompt & imagesart guides |
 | [realistic-talking-head](skills/realistic-talking-head/SKILL.md) | Realistic talking-head production: the on-camera speaker must actually speak (native generated voice, lip-synced), one locked portrait frame for the whole video, one line per shot ≤10s, broadcast-grade Mandarin clause in every prompt, five-item per-shot prompt checklist, mouth-open frame QC | own distillation |
 | [sfx-sound-design](skills/sfx-sound-design/SKILL.md) | SFX sound design for short video: pick effects from catalogue metadata (`use_for`/`avoid_for`), align each sound's sync point to the event frame, duck under voice, 2–5 placements per 25s clip, ffmpeg placement recipes | Wyzowl sfx-kit (CC0), method distilled from production use |
+| [douyin-commerce-storyboard](skills/douyin-commerce-storyboard/SKILL.md) | Douyin commerce short-video method: script split into one selling point per shot, a shots.json manifest as the generation contract, and a hard budget gate — 480p dry-run cost estimate by default, explicit execute flag, keys from environment only, frame-extract QC before upscale | AllenZhan0707 (douyin-ai-commerce-skill, MIT); independent rewrite |
 
 ## Tools
 
